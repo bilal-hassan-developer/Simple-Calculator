@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        alert("Basic Calculator For Addition , Subtraction, Multiplication and Division")
+        function calculater(){
+        let num1= prompt("enter your first number");
+        num1 = Number(num1);
+        let num2= prompt("enter your second number");
+        num2 = Number(num2);
+        let operation= prompt("enter your operation you want to do add, sub, mul or div");
+        let result = 0;
+        if (operation === "add")
+        {
+            result = num1+num2;
+        }
+        if (operation === "sub")
+        {
+            result = num1-num2;
+        }
+        if (operation === "mul")
+        {
+            result = num1*num2;
+        }
+        if (operation === "div")
+        {
+            if(num2 !== 0)
+        {
+            result = num1 / num2;
+        }
+        else{
+            result ="Error: Division by 0! use other number"
+        }
+        }
+        return result;
+    }
+    const ans = calculater();
+    alert("answer =" + ans)
+
+    </script>
+</body>
+</html>
